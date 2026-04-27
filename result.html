@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='stylesheet.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h2 class="score">📊 Match Score: {{ score }}%</h2>
+
+        <div class="section">
+            <h3>✅ Matched Skills</h3>
+            <ul>
+                {% for skill in matched %}
+                <li class="good">{{ skill }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>❌ Missing Skills</h3>
+            <ul>
+                {% for skill in missing %}
+                <li class="bad">{{ skill }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="section">
+            <h3>📚 Learning Plan</h3>
+            <ul>
+                {% for skill, plan_text in plan.items() %}
+                <li><b>{{ skill }}</b>: {{ plan_text }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <a href="/" class="back-btn">⬅ Back</a>
+
+    </div>
+</div>
+
+</body>
+</html>

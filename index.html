@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillGap AI Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='stylesheet.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🚀 SkillGap AI Agent</h1>
+        <p>Analyze your resume and get a personalized learning plan</p>
+
+        <form method="POST">
+            <textarea name="resume" placeholder="📄 Paste your Resume here..." required></textarea>
+            <textarea name="jd" placeholder="💼 Paste Job Description here..." required></textarea>
+            <button type="submit">Analyze Skills</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
